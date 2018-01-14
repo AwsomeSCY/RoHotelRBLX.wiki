@@ -1,12 +1,14 @@
-RoHotel Interview Guide
+# RoHotel Interview Guide
 
+## Information
 Welcome to this page! This page will guide you along the interviews/applications.
 
-Interview Questions
+
+### Interview Questions
     There are a total of 8 questions. For each question, there is a time limit, Everyone MUST follow that time limit. If the interviewee crosses over the time limit, he/she will have an immediate fail. We want fast and excellent staff.
 We are NOT interviewing LRs. If you want to be a LR, please apply, and not attend an interview session.
 
-TIPS FOR INTERVIEWS (MR/HR) (NOT APPLICATION):
+### TIPS FOR INTERVIEWS (MR/HR) (NOT APPLICATION):
  Use grammar at all times. Grammar is the key to passing the interviews.
     If you reply with more than the recommended number of sentences, it will increase your chances of passing the interview.
 
@@ -26,7 +28,7 @@ NOTE: These are the LR questions. No interviews conducted for hiring of LRs. Onl
 Result: You have passed/failed the interview.
 Q8. If the interviewee does not agree to that question, please fail immediately.
 
-MR Interview Questions:
+## MR Interview Questions:
 1 What position do you seek? (music30 seconds) [MR Ranks: Head of Services, Head of Security, Head Receptionist, Management.
 (Senior Management rank is not applicable. Only earned based on promotion.)
 *Do not reply to this question if the person who you are interviewing: “Which rank is the best?” or any similar questions, Just say: “Choose one.”
@@ -41,8 +43,9 @@ MR Interview Questions:
 10 How can you help RoHotel? (3 sentences)
 11 Do you have discord? If so, mention it. [Not compulsory to have discord] (Optional: Join our discord: https://discord.gg/j6VhwTM)
 12 How would you lead other staff? How would you help them? (2 sentences) (2 minutes)
-13 Type as fast as you can, we want fast typers and excellent MRs.
-HR Interview Questions:
+13 Type as fast as you can, we want fast typers and excellent MRs. (Application Only)
+
+## HR Interview Questions:
 1 What position are you seeking? (music30 seconds)
 -High Ranks available for hiring: Shift Manager, General Manager
 *Do not reply to this question if the person who you are interviewing: “Which is better? SM or GM?” or any similar questions. Just say: “Choose one.”
